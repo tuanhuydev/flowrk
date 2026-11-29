@@ -293,8 +293,12 @@
 	:global(body) {
 		margin: 0;
 		padding: 0;
-		font-family: system-ui, -apple-system, sans-serif;
 		overflow: hidden;
+	}
+
+	/* Native controls don't take the host's font unless told to. */
+	.app-container :global(:is(button, input, select, textarea)) {
+		font-family: inherit;
 	}
 
 	.app-container {
