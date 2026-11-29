@@ -304,7 +304,9 @@
 	.app-container {
 		display: flex;
 		flex-direction: column;
-		height: 100%;
+		height: calc(100% - var(--app-frame-bottom, 0px));
+		border-radius: var(--ds-radius-lg, 0);
+		overflow: hidden;
 		background: #1a1a2e;
 	}
 
